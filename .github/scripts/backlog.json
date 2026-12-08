@@ -1,6 +1,5 @@
 {
   "upcoming": [
-    "052-auto",
     "053-auto",
     "054-auto",
     "055-auto",
@@ -59,7 +58,8 @@
     "048-auto",
     "049-auto",
     "050-auto",
-    "051-auto"
+    "051-auto",
+    "052-auto"
   ],
   "last_generated": "2026-12-01T01:02:41.947456",
   "quadrant_counter": {
