@@ -2,7 +2,13 @@
   "upcoming": [
     "062-auto",
     "063-auto",
-    "064-auto"
+    "064-auto",
+    "065-auto",
+    "066-auto",
+    "067-auto",
+    "068-auto",
+    "069-auto",
+    "070-auto"
   ],
   "featured": [
     "001-xian-shi-bian",
@@ -67,10 +73,10 @@
     "060-auto",
     "061-auto"
   ],
-  "last_generated": "2026-12-17T01:01:58.288619",
+  "last_generated": "2027-01-02T01:02:24.647150",
   "quadrant_counter": {
-    "modern": 43,
-    "ancient": 11,
-    "world": 10
+    "modern": 47,
+    "ancient": 12,
+    "world": 11
   }
 }

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANO-070 司馬遷：分散式備份的史官 — 腦洞歷史</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <article class="episode-page">
+
+    <a href="../index.html" class="back-link">◂ 返回檔案庫</a>
+
+    <header class="dossier-header">
+      <div class="dossier-label">◈ 異常觀測檔案 ANO-070</div>
+      <div class="dossier-fields">
+        <div class="dossier-field">
+          <span class="field-label">觀測對象</span>
+          <span class="field-value">司馬遷（約前145–約前86）</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">異常類型</span>
+          <span class="field-value anomaly-type">分散式備份協議（Distributed Backup Protocol）</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">時間定位</span>
+          <span class="field-value">前110年–前90年</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">異常等級</span>
+          <span class="field-value anomaly-level">██████████ 9.6/10</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">時空象限</span>
+          <span class="field-value quadrant-ancient">古代中國 ▸ 深層掃描區</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">關聯個體</span>
+          <span class="field-value">司馬談、漢武帝、任安、李陵</span>
+        </div>
+        <div class="dossier-field">
+          <span class="field-label">檔案狀態</span>
+          <span class="field-value" style="color:#e8b860;">部分解密 ▸ 正本已佚</span>
+        </div>
+      </div>
+      <div class="dossier-tags">
+        <span class="tag">#史記</span>
+        <span class="tag">#受宮刑</span>
+        <span class="tag">#藏之名山</span>
+        <span class="tag">#副在京師</span>
+        <span class="tag">#究天人之際</span>
+      </div>
+    </header>
+
+    <section class="episode-part part-0">
+      <div class="part-label">Part 0</div>
+      <h2 class="part-title">信號異常</h2>
+
+      <p>公元前99年，一個四十七歲的太史令因為替戰敗投降匈奴的李陵說了幾句公道話，被漢武帝下獄，判處死刑。按照漢代法律，死刑可以用錢贖，也可以用宮刑代替。他沒有錢。他選擇了宮刑。</p>
+
+      <p>正常人不會做這個選擇。宮刑在漢代是比死更屈辱的刑罰。但他活下來了。他活下來的唯一理由，寫在他給朋友任安的信裡：「人固有一死，或重於泰山，或輕於鴻毛。」他要活著寫完一部書。</p>
+
+      <p>這部書就是《史記》——從傳說中的黃帝到漢武帝，三千年的歷史，一百三十篇，五十二萬六千五百字。</p>
+
+      <p>但最異常的不是這部書的規模，而是他完成之後的處理方式。他在《太史公自序》中寫道：「藏之名山，副在京師，俟後世聖人君子。」——正本藏到名山裡，副本留在京城。這不是一個史官的寫作行為，這是檔案管理員的備份協議：重要數據必須異地備份，防止單點失效。</p>
+    </section>
+
+    <section class="episode-part">
+      <div class="part-label">Part 1</div>
+      <h2 class="part-title">異常觀測報告</h2>
+
+      <div class="sub-section">
+        <h4>1.1 異常類型判定</h4>
+        <p><strong>歸類：分散式備份協議（Distributed Backup Protocol）</strong></p>
+        <p>目標個體在完成大規模歷史數據集（《史記》）的編纂後，執行了一套明確的分散式備份策略：正本藏於名山（異地冷備份），副本存於京師（本地熱備份）。他同時在文本中內嵌了冗餘校驗資訊（本紀、表、書、世家、列傳五種體裁互相交叉驗證），並將個人生命（宮刑後的餘生）作為備份寫入的執行成本。其異常特徵是：備份協議的設計超越了當時的檔案管理常識，且在正本已佚的情況下，副本系統成功完成了數據傳承。</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>1.2 關鍵異常點</h4>
+        <ul class="evidence-list">
+          <li><strong>異常點一：以生命為寫入成本。</strong>司馬遷在公元前99年因李陵案下獄，被判死刑，以宮刑抵死。他選擇宮刑的唯一理由是完成父親司馬談未竟的史書編纂。這是一個以身體完整性為代價的數據寫入操作。</li>
+          <li><strong>異常點二：異地備份的明確指令。</strong>《史記·太史公自序》記載：「藏之名山，副在京師，俟後世聖人君子。」正本藏於名山（異地冷備份），副本留於京師（本地熱備份）。這是最早見於中國文獻的明確異地備份指令之一。</li>
+          <li><strong>異常點三：冗餘校驗結構。</strong>《史記》的五種體裁（本紀、表、書、世家、列傳）形成交叉驗證：同一事件在不同篇章中從不同角度記述，形成冗餘校驗。這種結構使數據在傳抄過程中即使部分損壞，也能通過交叉比對恢復。</li>
+          <li><strong>異常點四：正本已佚，副本存活。</strong>名山正本已不可考，但京師副本系統（後世傳抄本）成功傳承至今。分散式備份策略在正本失效的情況下完成了數據保全——這是該協議有效性的最終驗證。</li>
+          <li><strong>異常點五：作者身份的自我加密。</strong>司馬遷在《史記》中對自身遭遇的記述極為克制（主要在《太史公自序》與《報任安書》），將個人苦難加密在歷史敘事中。後世讀者需要解密才能理解他為何要執行如此極端的備份協議。</li>
+        </ul>
+      </div>
+
+      <div class="sub-section">
+        <h4>1.3 推演敘事</h4>
+        <p>如果把《史記》看作一個運行三千年的歷史數據集，司馬遷是它的架構師。他面臨的風險是：數據集規模龐大（五十二萬字）、傳抄成本極高、政治環境不穩定（漢武帝時期）。他的解決方案是分散式備份：正本藏名山，副本留京師，冗餘校驗內嵌於五種體裁。最關鍵的是，他把自己的人生作為寫入成本——宮刑後的餘生全部投入這個備份協議的執行。公元前90年前後他完成書稿並執行備份指令，此後事蹟不詳。名山正本消失，但京師副本通過傳抄網絡存活了兩千多年。這個協議成功了。</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>1.4 可信度評估</h4>
+        <p><strong>可信度：██████████ 96%</strong></p>
+        <p>點評：司馬遷受宮刑、完成《史記》、寫下「藏之名山，副在京師」均有確鑿文獻依據，「分散式備份」的比喻精準捕捉了他的檔案管理意識，但需注意「備份」是後設建模，真實的傳承依賴於後世傳抄者網絡而非自動容錯機制。</p>
+      </div>
+    </section>
+
+    <section class="episode-part">
+      <div class="part-label">Part 2</div>
+      <h2 class="part-title">正史解碼</h2>
+
+      <div class="sub-section">
+        <h4>2.1 歷史現場</h4>
+        <p>司馬遷，約公元前145年生於龍門（今陝西韓城），其父司馬談為漢武帝時太史令。司馬談臨終前囑咐司馬遷完成史書編纂。司馬遷二十歲起漫遊各地，考察歷史遺跡，後任郎中、太史令。公元前104年開始撰寫《史記》。公元前99年，李陵率軍出擊匈奴，戰敗投降。司馬遷替李陵辯護，觸怒漢武帝，被下獄判死刑。因無錢贖死，他選擇接受宮刑。出獄後任中書令，繼續完成《史記》。全書約於公元前91年前後完成，共一百三十篇，五十二萬六千五百字，記載從黃帝到漢武帝太初年間約三千年的歷史。《史記》為紀傳體通史之開創，包括本紀十二篇、表十篇、書八篇、世家三十篇、列傳七十篇。司馬遷在《報任安書》中說明自己忍辱偷生的原因：「所以隱忍苟活，幽於糞土之中而不辭者，恨私心有所不盡，鄙陋沒世，而文采不表於後也。」</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>2.2 深層邏輯</h4>
+        <p>《史記》的編纂與備份策略需要放在漢代政治與文化環境中理解。漢武帝時期，史官職能已從巫史傳統轉向官方檔案管理，但司馬遷的父親司馬談仍抱有「究天人之際，通古今之變」的史學抱負。李陵案將司馬遷個人命運與史書編纂綁定：宮刑後的餘生成為寫作的物質基礎。他選擇「藏之名山，副在京師」的備份策略，反映了他對政治風險的清醒判斷：正本藏於名山（可能是私人藏書處或家族墓地），副本留京師（可能由親友或官方檔案機構保存）。這種雙重備份使他即使在生前無法公開全書，也能在身後實現傳承。</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>2.3 史家評價</h4>
+        <p>班固在《漢書·司馬遷傳》中評價《史記》「其文直，其事核，不虛美，不隱惡，故謂之實錄」。魯迅稱《史記》為「史家之絕唱，無韻之《離騷》」。史學界普遍認為，《史記》開創了紀傳體通史體裁，奠定了中國正史傳統，司馬遷的史學思想與文學成就均對後世產生了深遠影響。</p>
+        <p><strong>參考來源：</strong>《史記·太史公自序》；《漢書·司馬遷傳》；司馬遷《報任安書》；顧頡剛《古史辨》；李長之《司馬遷之人格與風格》。</p>
+      </div>
+    </section>
+
+    <section class="episode-part">
+      <div class="part-label">Part 3</div>
+      <h2 class="part-title">二象性觀察</h2>
+
+      <div class="sub-section">
+        <h4>3.1 腦洞為什麼成立</h4>
+        <p>「分散式備份協議」的比喻之所以有解釋力，是因為司馬遷確實執行了檔案管理員級別的操作：明確的異地備份指令（名山正本、京師副本）、冗餘校驗結構（五種體裁交叉驗證）、以及以生命為成本的寫入執行。他的選擇不是文學衝動，而是對數據保全風險的系統性應對。名山正本消失而京師副本存活的結果，也驗證了分散式備份的容錯有效性。這個比喻因此不是隨意附會，而是對其行為模式的結構性描述。</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>3.2 正史為什麼可靠</h4>
+        <p>正史中的司馬遷有明確的時間線與文獻記錄：公元前99年李陵案、受宮刑、任中書令、完成《史記》、寫作《報任安書》。《史記》一百三十篇的結構與字數有明確記載。這些都是可核驗的史料。「分散式備份」是後設建模，不能替代對具體歷史情境的分析——《史記》的傳承依賴於後世傳抄者網絡（如班固、劉向等），而非自動容錯機制。司馬遷的個人選擇也需放在漢代史官文化與政治環境中理解。</p>
+      </div>
+
+      <div class="sub-section">
+        <h4>3.3 尾聲</h4>
+        <p class="finale-line">「他把自己作為寫入成本，換取了數據的永久保存。」</p>
+        <p>司馬遷在《報任安書》中寫道：「亦欲以究天人之際，通古今之變，成一家之言。」他完成了這件事，代價是身體的完整性。名山正本已不可考，但京師副本通過兩千年的傳抄網絡存活至今。一個以宮刑換取寫作時間的史官，最終讓自己的數據集比他所記錄的所有王朝都更長壽。</p>
+      </div>
+    </section>
+
+    <nav class="episode-nav">
+      <a href="{PREV_FILE}" class="nav-prev">◂ 上一期</a>
+      <a href="{NEXT_FILE}" class="nav-next">下一期 ▸</a>
+    </nav>
+
+  </article>
+</body>
+</html>
